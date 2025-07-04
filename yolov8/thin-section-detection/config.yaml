@@ -1,0 +1,6 @@
+path: /path/to/dataset/yolov8
+train: images/train
+val: images/validation
+
+names:
+  0: Rock
